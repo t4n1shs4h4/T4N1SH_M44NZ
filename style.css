@@ -1,1 +1,17 @@
-
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background: #eef5f1;
+  color: #14332a;
+}
+main { max-width: 34rem; margin: 0 auto; padding: 4rem 1.5rem; }
+h1 { font-size: 2.5rem; line-height: 1.15; }
+label { display: block; font-weight: 600; }
+input, button { font: inherit; padding: .5rem .8rem; border-radius: 6px; }
+input { border: 1px solid #5c7d72; }
+button { border: 0; background: #14664c; color: #fff; cursor: pointer; }
+@media (prefers-color-scheme: dark) {
+  body { background: #10231d; color: #e3f1eb; }
+}
